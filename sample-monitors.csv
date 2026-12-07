@@ -1,0 +1,8 @@
+workstation,monitor,serial,size_inches,connection,status
+WS-014,Dell P2419H,DL-1001,24,DisplayPort,connected
+WS-021,HP E24 G4,HP-2001,24,HDMI,connected
+WS-021,Dell P2419H,DL-1001,24,DisplayPort,connected
+WS-007,Samsung S24C310,SM-3001,24,VGA,connected
+WS-033,LG 24MP400,LG-4001,24,HDMI,missing
+WS-009,AOC 24B2XH,,24,HDMI,connected
+WS-005,Dell P2719H,DL-5001,27,DisplayPort,connected
